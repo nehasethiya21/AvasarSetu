@@ -1,0 +1,5 @@
+avasarsetu_frontend/node_modules/
+avasarsetu_backend/.venv/
+.env
+__pycache__/
+*.pyc

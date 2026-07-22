@@ -1,0 +1,296 @@
+{
+  "app": {
+    "name": "AvasarSetu",
+    "tagline": "AVASARSETU - Bridging Citizens and Services"
+  },
+  "auth": {
+    "signInTitle": "Welcome Back",
+    "signInSubtitle": "Sign in to continue to AvasarSetu",
+    "signUpTitle": "Create your account",
+    "signUpSubtitle": "Register to find eligible government schemes",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "As per your ID",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "At least 6 characters",
+    "confirmPasswordLabel": "Confirm Password",
+    "confirmPasswordPlaceholder": "Re-enter your password",
+    "createAccount": "Create Account",
+    "signInInstead": "Sign in instead",
+    "haveAccount": "Already have an account?",
+    "noAccount": "New to AvasarSetu?",
+    "signIn": "Sign In",
+    "passwordsMatch": "Passwords match",
+    "passwordsMismatch": "Passwords don't match yet"
+  },
+  "common": {
+    "loading": "Loading...",
+    "back": "Back"
+  },
+  "onboarding": {
+    "badge": "Final Step · Setup Your Profile",
+    "title": "Complete Your Citizen Profile",
+    "subtitle": "AvasarSetu matches your profile to discover specific central & state benefits you qualify for.",
+    "subtext": "3 sections · all information is private and secure",
+    "selectPlaceholder": "Select",
+    "submit": "Generate Scheme Matches",
+    "saving": "Saving citizen profile...",
+    "privacy": "Your data is stored securely and used only for local scheme calculations.",
+    "sections": {
+      "location": "1. Geographic Location",
+      "personal": "2. Demographics",
+      "status": "3. Socio-Economic Profile"
+    },
+    "fields": {
+      "state": "State / Union Territory",
+      "district": "District Name",
+      "age": "Age (in Years)",
+      "gender": "Gender",
+      "maritalStatus": "Marital Status",
+      "category": "Social Category",
+      "occupation": "Occupation Status",
+      "annualIncome": "Annual Family Income (in Rupees)",
+      "educationLevel": "Education Level",
+      "disabilityStatus": "Are you Specially Abled / Disabled?"
+    },
+    "placeholders": {
+      "state": "Select your State",
+      "district": "Enter district",
+      "age": "e.g. 24",
+      "gender": "Select gender",
+      "maritalStatus": "Select status",
+      "category": "Select category",
+      "occupation": "Select occupation",
+      "annualIncome": "e.g. 250000",
+      "educationLevel": "Select education level",
+      "disabilityStatus": "Select Yes/No"
+    },
+    "options": {
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      },
+      "maritalStatus": {
+        "single": "Single",
+        "married": "Married",
+        "widowed": "Widowed",
+        "divorced": "Divorced"
+      },
+      "category": {
+        "general": "General",
+        "obc": "OBC",
+        "sc": "SC",
+        "st": "ST"
+      },
+      "occupation": {
+        "student": "Student",
+        "farmer": "Farmer",
+        "worker": "Worker / Labour",
+        "entrepreneur": "Entrepreneur / Business Owner",
+        "unemployed": "Unemployed",
+        "retired": "Retired / Pensioner"
+      },
+      "education": {
+        "below10": "Below 10th / 10th Standard",
+        "intermediate": "Intermediate / 12th / Diploma",
+        "ug": "Undergraduate (UG)",
+        "pg": "Postgraduate (PG)",
+        "phd": "PhD / Doctorate",
+        "any": "No formal education / Any"
+      },
+      "yesNo": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    }
+  },
+  "dashboard": {
+    "welcome": "Namaste",
+    "portalActive": "Citizen Portal Active",
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "eligibleCount": "You're eligible for {{count}} new schemes",
+    "statsEligible": "Eligible Schemes",
+    "statsVisited": "Visited Schemes",
+    "statsBenefits": "Total Benefits",
+    "topMatches": "Your Top Matches",
+    "searchResults": "Search Results for \"{{query}}\"",
+    "viewAll": "View All",
+    "loadingMatches": "Loading Matches...",
+    "noMatchesFound": "No Matches Found",
+    "noMatchesSubtext": "Try filling more details in edit profile to get recommendations.",
+    "updateProfile": "Update Profile",
+    "emptySearch": "Type a query to search government schemes.",
+    "noSearchResults": "No schemes found matching \"{{query}}\"",
+    "recentlyViewed": "Recently Viewed",
+    "noRecentlyViewed": "No recently viewed schemes yet.",
+    "youQualify": "You Qualify",
+    "benefitLabel": "Benefit",
+    "checkDetails": "Check Details",
+    "loadingDetails": "Loading details...",
+    "collapseDetails": "Less Info",
+    "expandDetails": "Learn More",
+    "applyOnline": "Apply Online",
+    "voiceAssistantBrief": "Voice Assistant",
+    "voiceSpeakFarmer": "Speak \"Farmer\", \"Student\", etc.",
+    "listeningSpeakNow": "Listening... Speak now",
+    "youSaid": "You said:",
+    "speakToSahayak": "Speak to AvasarSetu",
+    "uploadDocuments": "Upload Documents",
+    "schemeDetails": "Scheme Details",
+    "eligibilityCriteria": "Eligibility Criteria",
+    "requiredDocuments": "Required Documents",
+    "howToApply": "How to Apply",
+    "schemeLevel": "Level",
+    "summaryText": "We matched your profile with the national database. Below are the schemes you can apply for in",
+    "profileSummary": "Profile Summary",
+    "profileComplete": "Profile Complete",
+    "completeProfile": "Complete Profile",
+    "tabs": {
+      "eligible": "Eligible Schemes",
+      "search": "Search All Schemes"
+    },
+    "searchPlaceholder": "Search schemes e.g. Farmer subsidy, PM Kisan, Post-Matric Scholarship...",
+    "noSchemes": "No schemes found matching your profile",
+    "noSchemesSubtext": "Try updating your annual income, category or occupation details.",
+    "updateProfile": "Update Profile",
+    "emptySearch": "Type in search bar or use the Voice Assistant button to speak your query.",
+    "noSearchResults": "No schemes found matching",
+    "voiceAssistant": "Voice Assistant",
+    "voiceDesc": "Ask AvasarSetu to search schemes. Speak in Telugu, Hindi or English.",
+    "voiceTry": "Try saying:",
+    "voiceSupports": "Supports English, Hindi (हिंदी) & Telugu (తెలుగు)",
+    "recentlyViewed": "Recently Viewed",
+    "noRecentlyViewed": "No recently viewed schemes yet. Click schemes to view details.",
+    "schemeLevel": "Level",
+    "collapseDetails": "Collapse Details",
+    "expandDetails": "Expand Details"
+  },
+  "documents": {
+    "vaultTitle": "AvasarSetu · Document Vault",
+    "secureStorage": "Secure Storage (AES-256)",
+    "title": "Verify your certificates",
+    "desc": "Upload your Aadhaar, Income Certificate, and Caste Certificate. Verified documents bypass manual verification queues during scheme applications, accelerating processing.",
+    "vaultLoad": "Opening document vault...",
+    "vaultError": "Failed to load document vault.",
+    "uploadSuccess": "uploaded successfully!",
+    "formatsError": "Invalid file format. Only PDF, JPG, JPEG, and PNG are allowed.",
+    "sizeError": "File is too large. Maximum allowed size is 5MB.",
+    "viewFile": "View File",
+    "reupload": "Re-upload",
+    "upload": "Upload File",
+    "uploading": "Uploading...",
+    "verified": "Verified",
+    "privacyTitle": "Privacy & Security Shield",
+    "privacyDesc": "All documents uploaded to AvasarSetu are stored securely in isolated private storage containers. Only you and authorized government officers verify these files. They are never shared publicly.",
+    "types": {
+      "aadhaar": {
+        "title": "Aadhaar Card",
+        "desc": "Proof of identity & residence (mandatory for most schemes)"
+      },
+      "income": {
+        "title": "Income Certificate",
+        "desc": "Government issued proof of household income (for subsidy matching)"
+      },
+      "caste": {
+        "title": "Caste Certificate",
+        "desc": "For SC, ST, or OBC category scheme matching (if applicable)"
+      }
+    }
+  },
+  "home": {
+    "heroEffortless": "made effortless",
+    "heroSub": "Discover welfare schemes, benefits & services you're eligible for — in seconds, in your language.",
+    "signedInAs": "Signed in as",
+    "features": {
+      "secureTitle": "Secure OTP Login",
+      "secureDesc": "Phone-verified, no passwords needed",
+      "langTitle": "Your Language",
+      "langDesc": "English, हिंदी, తెలుగు & ಕನ್ನಡ",
+      "matchTitle": "Instant Matching",
+      "matchDesc": "AI-powered scheme eligibility"
+    },
+    "stats": {
+      "schemes": "Govt Schemes",
+      "states": "States Covered",
+      "langs": "Languages"
+    },
+    "footer": "© 2026 AvasarSetu · Empowering citizens across India"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "my-schemes": "My Schemes",
+    "explore": "Explore",
+    "profile": "Profile",
+    "settings": "Settings",
+    "help": "Help"
+  },
+  "settings": {
+    "title": "Application Settings",
+    "heading": "Settings",
+    "subheading": "Manage portal preferences and notifications",
+    "languageSection": "Preferred Language",
+    "languageDesc": "Select your default translation language for central and state schemes:",
+    "notificationsSection": "Notification Channels",
+    "notificationsDesc": "Choose how you wish to receive updates regarding newly matched schemes or deadlines:",
+    "emailAlerts": "Email Alerts",
+    "emailAlertsDesc": "Receive updates in your email inbox",
+    "saveSuccess": "Settings saved successfully!"
+  },
+  "help": {
+    "title": "Help & Support",
+    "back": "Back",
+    "heading": "How can we help you?",
+    "subheading": "Chat with our AI Assistant to find answers instantly.",
+    "chatPlaceholder": "Ask a question about government schemes...",
+    "faqSection": "Frequently Asked Questions",
+    "contactSection": "Contact Us",
+    "quickLinks": "Quick Links",
+    "errorAI": "Sorry, I encountered an error connecting to the AI server. Please try again later.",
+    "suggestedTitle": "Suggested Questions",
+    "suggested1": "What education schemes am I eligible for?",
+    "suggested2": "How do I apply for farmer subsidies?",
+    "suggested3": "What documents do I need for health schemes?"
+  },
+  "myschemes": {
+    "title": "My Schemes",
+    "subtitle": "Browse all available government schemes in our directory",
+    "searchPlaceholder": "Search all schemes...",
+    "available": "Available",
+    "loadMore": "Load More Schemes",
+    "categories": {
+      "all": "All Categories",
+      "agriculture": "Agriculture, Rural & Environment",
+      "education": "Education & Learning",
+      "health": "Health & Wellness",
+      "banking": "Banking, Financial Services & Insurance",
+      "welfare": "Social Welfare & Empowerment",
+      "women": "Women & Child",
+      "business": "Business & Entrepreneurship"
+    }
+  },
+  "explore": {
+    "title": "Explore Schemes",
+    "subtitle": "Discover government policies, awards, subsidies, and central grants",
+    "searchPlaceholder": "Search by keywords, tags...",
+    "welfareSchemes": "Welfare Schemes",
+    "statesCovered": "States & UTs",
+    "statesCoveredVal": "37 Covered",
+    "activeMinistries": "Active Ministries",
+    "activeMinistriesVal": "15+ Depts",
+    "monthlyVisitors": "Monthly Visitors",
+    "browseByDept": "Browse by Department",
+    "targetCitizen": "Target Citizen",
+    "allCitizens": "All Citizens",
+    "filteredResults": "Filtered Search Results",
+    "trendingSchemes": "Trending Government Schemes",
+    "allSchemes": "All Schemes",
+    "central": "Central",
+    "state": "State",
+    "noSchemesExplore": "No schemes matching explore filters",
+    "noSchemesExploreSub": "Try clearing some query inputs or filter tags."
+  }
+}
